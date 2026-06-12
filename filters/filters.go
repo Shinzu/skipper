@@ -277,6 +277,7 @@ const (
 	TarpitName                                 = "tarpit"
 	AbsorbName                                 = "absorb"
 	AbsorbSilentName                           = "absorbSilent"
+	LuckyNumberName                            = "luckyNumber"
 	UniformRequestLatencyName                  = "uniformRequestLatency"
 	UniformResponseLatencyName                 = "uniformResponseLatency"
 	NormalRequestLatencyName                   = "normalRequestLatency"

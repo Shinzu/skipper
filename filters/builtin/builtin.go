@@ -107,6 +107,8 @@ const (
 	InlineContentName = filters.InlineContentName
 	// Deprecated, use filters.InlineContentIfStatusName instead
 	InlineContentIfStatusName = filters.InlineContentIfStatusName
+	// Deprecated, use filters.LuckyNumberName instead
+	LuckyNumberName = filters.LuckyNumberName
 	// Deprecated, use filters.HeaderToQueryName instead
 	HeaderToQueryName = filters.HeaderToQueryName
 	// Deprecated, use filters.QueryToHeaderName instead
@@ -154,6 +156,7 @@ func Filters() []filters.Spec {
 		NewStripQuery(),
 		NewInlineContent(),
 		NewInlineContentIfStatus(),
+		NewLuckyNumber(),
 		NewLoopbackIfStatus(),
 		flowid.New(),
 		xforward.New(),
