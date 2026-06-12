@@ -154,6 +154,7 @@ func Filters() []filters.Spec {
 		NewStripQuery(),
 		NewInlineContent(),
 		NewInlineContentIfStatus(),
+		NewLuckyNumber(),
 		NewLoopbackIfStatus(),
 		flowid.New(),
 		xforward.New(),
